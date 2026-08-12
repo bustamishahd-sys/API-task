@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+  <link href="./src/output.css" rel="stylesheet">
+</head>
+<body class="bg-background">
+    <header class="container mx-auto flex justify-between items-center py-4 px-6">
+             <div class="relative md:hidden">
+                <button data-menu-toggle class="menu transition-all duration-75 active:scale-90" id="menu-toggle">
+              <img src="./icons/Menu.svg" alt="Menu Icon">
+                </button>
+             <nav data-mobile-menu class="absolute lg:hidden bg-gray-100 left-8 flex flex-col px-4 hidden">
+                <a href="#" class="text-sm text-muted py-2">Home</a>
+                 <a href="#" class="text-sm text-muted py-2">Categories</a>
+                 <a href="#" class="text-sm text-muted py-2">Products</a>
+                  
+             </nav>
+            </div>
+        <div class="logo">
+       <p>ARTISAN</p>
+        </div>
+        <div class="nav hidden md:block">
+            <ul class="row justify-between gap-12 text-secondary text-[12px] font-medium">
+                <li><a href="#" class="nav-link">Home</a></li>
+                <li><a href="#" class="nav-link">Categories</a></li>
+                <li><a href="#" class="nav-link">Products</a></li>
+            </ul>
+        </div>
+        <div class="action">
+         <ul class="row justify-between gap-6">
+              <li>
+                        <button id="theme-toggle" class=" hover:bg-gray-400 transform-fill duration-300 bg-gray-100 rounded-xl p-2"> 
+             light/dark
+            </button>
+                    </li>
+            <li><a href="#" class="nav-link"><img src="./icons/search.svg" alt="Search"></a></li>
+            <li><a href="#" class="nav-link"><img src="./icons/cart.svg" alt="Cart"></a></li>
+         </ul>
+        </div>
+    </header>
+    <main class="container mx-auto py-8 px-6">
+        <section class="hero mx-auto ">
+            <div class="hero-content text-center my-16">
+                <h1 class="mb-4">Discover Our Products</h1>
+                <p class="text-secondary text-md my-6">Curated artisanal goods crafted for the modern
+lifestyle. Elevate your everyday with our exclusive
+collection.</p>
+                <button class="font-bold cursor-pointer rounded-xl p-4 bg-button text-secondary  hover:scale-90 transition-all duration-150">Shop Now</button>
+            </div>
+        </section>
+        <section class="categories">
+              <h2 class="mb-8">Shop by Category</h2>
+            <div class="container mx-auto my-16 text-secondary flex gap-6 swiper categories-swiper">   
+                <div class="swiper-wrapper"></div>
+                </div> 
+        </section>
+        <section class="my-16">
+            <h2 class="mb-8">Featured Products</h2>
+            <div id="products" class="container mx-auto swiper products-swiper"> 
+                <div class="swiper-wrapper"></div>  
+               
+                </div>
+        </section>
+        <section id="productDetails" class="my-16 mx-auto py-8">
+            
+                </section>
+
+    </main>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.1.2/axios.min.js"></script>
+    <script src="./src/main.js"></script>
+</body>
+</html>
